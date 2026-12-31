@@ -1,0 +1,15 @@
+{
+  "name": "Dev Bhoomi FPO Portal",
+  "short_name": "FPO Portal",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#14532d",
+  "icons": [
+    {
+      "src": "./logo%20of%20portal.jpeg",
+      "sizes": "512x512",
+      "type": "image/jpeg"
+    }
+  ]
+}
